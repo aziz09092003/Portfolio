@@ -4,8 +4,8 @@ const nextConfig = {
   images: {
     unoptimized: true
   },
-  basePath: '/Porfolio',
-  assetPrefix: '/Porfolio/'
+  basePath: '/Portfolio',
+  assetPrefix: '/Portfolio/'
 }
 
 module.exports = nextConfig

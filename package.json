@@ -2,7 +2,7 @@
   "name": "web3-portfolio",
   "version": "0.1.0",
   "private": true,
-  "homepage": "https://aziz09092003.github.io/Porfolio",
+  "homepage": "https://aziz09092003.github.io/Portfolio",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
