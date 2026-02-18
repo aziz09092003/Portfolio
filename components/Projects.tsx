@@ -28,7 +28,7 @@ const projects: Project[] = [
     description: 'Secure and transparent decentralized voting application using Solidity smart contracts deployed on Ethereum blockchain.',
     tech: ['Solidity', 'Hardhat', 'MetaMask', 'Ganache'],
     icon: Lock,
-    link: '#'
+    link: 'https://github.com/aziz09092003/Voting-Dapp'
   },
   {
     id: 3,

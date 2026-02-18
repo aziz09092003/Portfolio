@@ -1,11 +1,9 @@
 /** @type {import('next').NextConfig} */
 const nextConfig = {
-  output: 'export',
+  // Vercel automatically handles Next.js builds
   images: {
     unoptimized: true
-  },
-  basePath: '/Portfolio',
-  assetPrefix: '/Portfolio/'
+  }
 }
 
 module.exports = nextConfig
