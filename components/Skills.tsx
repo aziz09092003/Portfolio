@@ -52,25 +52,25 @@ const blockchains = [
 
 export default function Skills() {
   return (
-    <section id="skills" className="py-20 px-4 relative">
+    <section id="skills" className="py-16 sm:py-20 px-4 relative">
       <div className="max-w-7xl mx-auto">
         {/* Section Title */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-center mb-16"
+          className="text-center mb-12 sm:mb-16"
         >
-          <h2 className="text-5xl md:text-6xl font-bold mb-4 mesh-gradient-text">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-3 sm:mb-4 mesh-gradient-text">
             Tech Stack
           </h2>
-          <p className="text-gray-400 text-lg">
+          <p className="text-gray-400 text-base sm:text-lg px-4">
             Cutting-edge Web3 technologies and frameworks
           </p>
         </motion.div>
 
         {/* Skills Grid */}
-        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 mb-16">
+        <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 sm:gap-6 mb-12 sm:mb-16">
           {skills.map((skill, index) => {
             const IconComponent = skill.icon
             return (
@@ -81,17 +81,17 @@ export default function Skills() {
                 viewport={{ once: true }}
                 transition={{ delay: index * 0.05 }}
                 whileHover={{ scale: 1.05, rotateY: 10 }}
-                className="glassmorphic rounded-2xl p-6 hover:neon-glow-cyan transition-all duration-300"
+                className="glassmorphic rounded-xl sm:rounded-2xl p-4 sm:p-6 hover:neon-glow-cyan transition-all duration-300"
               >
                 <motion.div
                   whileHover={{ rotate: 360 }}
                   transition={{ duration: 0.6 }}
-                  className={`w-12 h-12 rounded-lg bg-gradient-to-br ${skill.color} flex items-center justify-center mb-4`}
+                  className={`w-10 h-10 sm:w-12 sm:h-12 rounded-lg bg-gradient-to-br ${skill.color} flex items-center justify-center mb-3 sm:mb-4`}
                 >
-                  <IconComponent className="w-6 h-6 text-white" />
+                  <IconComponent className="w-5 h-5 sm:w-6 sm:h-6 text-white" />
                 </motion.div>
                 
-                <h3 className="font-semibold mb-2">{skill.name}</h3>
+                <h3 className="font-semibold mb-2 text-sm sm:text-base">{skill.name}</h3>
                 
                 {/* Progress Bar */}
                 <div className="w-full bg-white/10 rounded-full h-2 overflow-hidden">

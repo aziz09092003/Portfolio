@@ -4,18 +4,18 @@ import { motion } from 'framer-motion'
 
 export default function About() {
   return (
-    <section id="about" className="py-20 px-4 relative">
+    <section id="about" className="py-16 sm:py-20 px-4 relative">
       <div className="max-w-4xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="glassmorphic rounded-2xl p-8 md:p-12"
+          className="glassmorphic rounded-xl sm:rounded-2xl p-6 sm:p-8 md:p-12"
         >
-          <h2 className="text-4xl md:text-5xl font-bold mb-6 mesh-gradient-text">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-bold mb-4 sm:mb-6 mesh-gradient-text">
             About Me
           </h2>
-          <div className="space-y-4 text-gray-300 leading-relaxed">
+          <div className="space-y-3 sm:space-y-4 text-gray-300 leading-relaxed text-sm sm:text-base">
             <p>
               Hey! I'm <span className="text-neon-cyan font-semibold">Abdul Aziz</span>, a highly aspiring Blockchain Developer currently pursuing BS Software Engineering at UET Lahore. I have a strong foundation in Web3, smart contracts, and decentralized applications with hands-on experience in Solidity, Hardhat, and full-stack DApp development.
             </p>
@@ -30,7 +30,7 @@ export default function About() {
               whileInView={{ opacity: 1 }}
               viewport={{ once: true }}
               transition={{ delay: 0.3 }}
-              className="flex flex-wrap gap-3 mt-8"
+              className="flex flex-wrap gap-2 sm:gap-3 mt-6 sm:mt-8"
             >
               {['Solidity', 'Ethereum', 'Algorand', 'Smart Contracts', 'Web3.js', 'React.js'].map((tag, index) => (
                 <motion.span
@@ -40,7 +40,7 @@ export default function About() {
                   viewport={{ once: true }}
                   transition={{ delay: 0.4 + index * 0.1 }}
                   whileHover={{ scale: 1.1 }}
-                  className="px-4 py-2 glassmorphic rounded-full text-sm font-semibold text-neon-cyan border border-neon-cyan/30 hover:neon-glow-cyan transition-all"
+                  className="px-3 py-1.5 sm:px-4 sm:py-2 glassmorphic rounded-full text-xs sm:text-sm font-semibold text-neon-cyan border border-neon-cyan/30 hover:neon-glow-cyan transition-all"
                 >
                   {tag}
                 </motion.span>

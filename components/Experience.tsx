@@ -70,19 +70,19 @@ const experiences: Experience[] = [
 
 export default function Experience() {
   return (
-    <section id="experience" className="py-20 px-4 relative">
+    <section id="experience" className="py-16 sm:py-20 px-4 relative">
       <div className="max-w-6xl mx-auto">
         {/* Section Title */}
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
-          className="text-center mb-16"
+          className="text-center mb-12 sm:mb-16"
         >
-          <h2 className="text-5xl md:text-6xl font-bold mb-4 mesh-gradient-text">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-3 sm:mb-4 mesh-gradient-text">
             Experience
           </h2>
-          <p className="text-gray-400 text-lg">
+          <p className="text-gray-400 text-base sm:text-lg px-4">
             Building the decentralized future, one block at a time
           </p>
         </motion.div>
@@ -101,33 +101,33 @@ export default function Experience() {
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true }}
                 transition={{ duration: 0.6, delay: index * 0.2 }}
-                className={`relative mb-12 md:mb-16 ${
+                className={`relative mb-8 sm:mb-12 md:mb-16 ${
                   isEven ? 'md:pr-1/2' : 'md:pl-1/2 md:text-right'
                 }`}
               >
                 <div className={`md:w-1/2 ${isEven ? 'md:pr-12' : 'md:pl-12 md:ml-auto'}`}>
                   <motion.div
                     whileHover={{ scale: 1.02 }}
-                    className="glassmorphic rounded-2xl p-6 hover:neon-glow-violet transition-all duration-300"
+                    className="glassmorphic rounded-xl sm:rounded-2xl p-5 sm:p-6 hover:neon-glow-violet transition-all duration-300"
                   >
                     {/* Date Badge */}
                     <motion.div
                       whileHover={{ scale: 1.1 }}
-                      className={`inline-flex items-center gap-2 px-4 py-2 rounded-full bg-gradient-to-r ${exp.color} text-white text-sm font-semibold mb-4`}
+                      className={`inline-flex items-center gap-2 px-3 py-1.5 sm:px-4 sm:py-2 rounded-full bg-gradient-to-r ${exp.color} text-white text-xs sm:text-sm font-semibold mb-3 sm:mb-4`}
                     >
-                      <Calendar className="w-4 h-4" />
+                      <Calendar className="w-3 h-3 sm:w-4 sm:h-4" />
                       {exp.period}
                     </motion.div>
 
                     {/* Title & Company */}
-                    <h3 className="text-2xl font-bold mb-2">{exp.title}</h3>
-                    <div className="flex items-center gap-2 mb-4 text-neon-cyan">
-                      <Briefcase className="w-5 h-5" />
-                      <span className="font-semibold">{exp.company}</span>
+                    <h3 className="text-xl sm:text-2xl font-bold mb-2">{exp.title}</h3>
+                    <div className="flex items-center gap-2 mb-3 sm:mb-4 text-neon-cyan">
+                      <Briefcase className="w-4 h-4 sm:w-5 sm:h-5" />
+                      <span className="font-semibold text-sm sm:text-base">{exp.company}</span>
                     </div>
 
                     {/* Description */}
-                    <p className="text-gray-400 mb-4">{exp.description}</p>
+                    <p className="text-gray-400 mb-3 sm:mb-4 text-sm sm:text-base">{exp.description}</p>
 
                     {/* Achievements */}
                     <div className="space-y-2">
@@ -140,8 +140,8 @@ export default function Experience() {
                           transition={{ delay: index * 0.2 + i * 0.1 }}
                           className="flex items-start gap-2"
                         >
-                          <Award className="w-4 h-4 text-neon-cyan mt-1 flex-shrink-0" />
-                          <span className="text-sm text-gray-300">{achievement}</span>
+                          <Award className="w-3 h-3 sm:w-4 sm:h-4 text-neon-cyan mt-1 flex-shrink-0" />
+                          <span className="text-xs sm:text-sm text-gray-300">{achievement}</span>
                         </motion.div>
                       ))}
                     </div>
@@ -154,7 +154,7 @@ export default function Experience() {
                   whileInView={{ scale: 1 }}
                   viewport={{ once: true }}
                   transition={{ delay: index * 0.2 }}
-                  className={`absolute top-8 left-1/2 transform -translate-x-1/2 w-6 h-6 rounded-full bg-gradient-to-r ${exp.color} border-4 border-black hidden md:block`}
+                  className={`absolute top-8 left-1/2 transform -translate-x-1/2 w-5 h-5 sm:w-6 sm:h-6 rounded-full bg-gradient-to-r ${exp.color} border-4 border-black hidden md:block`}
                 />
               </motion.div>
             )

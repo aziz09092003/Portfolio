@@ -107,19 +107,19 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="py-20 px-4 relative">
+    <section id="contact" className="py-16 sm:py-20 px-4 relative">
       <div className="max-w-4xl mx-auto">
         <motion.div
           initial={{ opacity: 0, y: 20 }}
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ duration: 0.6 }}
-          className="text-center mb-12"
+          className="text-center mb-8 sm:mb-12"
         >
-          <h2 className="text-5xl md:text-6xl font-bold mb-4 mesh-gradient-text">
+          <h2 className="text-4xl sm:text-5xl md:text-6xl font-bold mb-3 sm:mb-4 mesh-gradient-text">
             Get In Touch
           </h2>
-          <p className="text-gray-400 text-lg">
+          <p className="text-gray-400 text-base sm:text-lg px-4">
             Let's build the future of Web3 together
           </p>
         </motion.div>
@@ -129,42 +129,42 @@ export default function Contact() {
           whileInView={{ opacity: 1, y: 0 }}
           viewport={{ once: true }}
           transition={{ delay: 0.2, duration: 0.6 }}
-          className="glassmorphic rounded-2xl p-8 md:p-12"
+          className="glassmorphic rounded-xl sm:rounded-2xl p-6 sm:p-8 md:p-12"
         >
-          <div className="grid md:grid-cols-2 gap-8 mb-8">
-            <div className="space-y-6">
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-full bg-gradient-to-br from-neon-cyan to-neon-violet flex items-center justify-center">
-                  <Mail className="w-6 h-6 text-black" />
+          <div className="grid md:grid-cols-2 gap-6 sm:gap-8 mb-6 sm:mb-8">
+            <div className="space-y-4 sm:space-y-6">
+              <div className="flex items-center gap-3 sm:gap-4">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-neon-cyan to-neon-violet flex items-center justify-center flex-shrink-0">
+                  <Mail className="w-5 h-5 sm:w-6 sm:h-6 text-black" />
                 </div>
-                <div>
-                  <div className="text-gray-400 text-sm">Email</div>
-                  <div className="font-semibold">aziz09092003@gmail.com</div>
-                </div>
-              </div>
-              
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-full bg-gradient-to-br from-neon-cyan to-neon-violet flex items-center justify-center">
-                  <Phone className="w-6 h-6 text-black" />
-                </div>
-                <div>
-                  <div className="text-gray-400 text-sm">Phone</div>
-                  <div className="font-semibold">+92 0318-6485186</div>
+                <div className="min-w-0">
+                  <div className="text-gray-400 text-xs sm:text-sm">Email</div>
+                  <div className="font-semibold text-sm sm:text-base break-all">aziz09092003@gmail.com</div>
                 </div>
               </div>
               
-              <div className="flex items-center gap-4">
-                <div className="w-12 h-12 rounded-full bg-gradient-to-br from-neon-cyan to-neon-violet flex items-center justify-center">
-                  <MapPin className="w-6 h-6 text-black" />
+              <div className="flex items-center gap-3 sm:gap-4">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-neon-cyan to-neon-violet flex items-center justify-center flex-shrink-0">
+                  <Phone className="w-5 h-5 sm:w-6 sm:h-6 text-black" />
                 </div>
                 <div>
-                  <div className="text-gray-400 text-sm">Location</div>
-                  <div className="font-semibold">Lahore, Pakistan</div>
+                  <div className="text-gray-400 text-xs sm:text-sm">Phone</div>
+                  <div className="font-semibold text-sm sm:text-base">+92 0318-6485186</div>
+                </div>
+              </div>
+              
+              <div className="flex items-center gap-3 sm:gap-4">
+                <div className="w-10 h-10 sm:w-12 sm:h-12 rounded-full bg-gradient-to-br from-neon-cyan to-neon-violet flex items-center justify-center flex-shrink-0">
+                  <MapPin className="w-5 h-5 sm:w-6 sm:h-6 text-black" />
+                </div>
+                <div>
+                  <div className="text-gray-400 text-xs sm:text-sm">Location</div>
+                  <div className="font-semibold text-sm sm:text-base">Lahore, Pakistan</div>
                 </div>
               </div>
             </div>
 
-            <form onSubmit={handleSubmit} className="space-y-4">
+            <form onSubmit={handleSubmit} className="space-y-3 sm:space-y-4">
               <div>
                 <input
                   type="text"
@@ -174,13 +174,13 @@ export default function Contact() {
                     setFormData({ ...formData, name: e.target.value })
                     if (errors.name) setErrors({ ...errors, name: '' })
                   }}
-                  className={`w-full px-4 py-3 bg-white/5 border ${errors.name ? 'border-red-500' : 'border-white/10'} rounded-lg focus:border-neon-cyan focus:outline-none transition-colors`}
+                  className={`w-full px-3 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base bg-white/5 border ${errors.name ? 'border-red-500' : 'border-white/10'} rounded-lg focus:border-neon-cyan focus:outline-none transition-colors`}
                 />
                 {errors.name && (
                   <motion.p
                     initial={{ opacity: 0, y: -5 }}
                     animate={{ opacity: 1, y: 0 }}
-                    className="text-red-400 text-sm mt-1"
+                    className="text-red-400 text-xs sm:text-sm mt-1"
                   >
                     {errors.name}
                   </motion.p>
@@ -196,13 +196,13 @@ export default function Contact() {
                     setFormData({ ...formData, email: e.target.value })
                     if (errors.email) setErrors({ ...errors, email: '' })
                   }}
-                  className={`w-full px-4 py-3 bg-white/5 border ${errors.email ? 'border-red-500' : 'border-white/10'} rounded-lg focus:border-neon-cyan focus:outline-none transition-colors`}
+                  className={`w-full px-3 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base bg-white/5 border ${errors.email ? 'border-red-500' : 'border-white/10'} rounded-lg focus:border-neon-cyan focus:outline-none transition-colors`}
                 />
                 {errors.email && (
                   <motion.p
                     initial={{ opacity: 0, y: -5 }}
                     animate={{ opacity: 1, y: 0 }}
-                    className="text-red-400 text-sm mt-1"
+                    className="text-red-400 text-xs sm:text-sm mt-1"
                   >
                     {errors.email}
                   </motion.p>
@@ -218,13 +218,13 @@ export default function Contact() {
                     setFormData({ ...formData, message: e.target.value })
                     if (errors.message) setErrors({ ...errors, message: '' })
                   }}
-                  className={`w-full px-4 py-3 bg-white/5 border ${errors.message ? 'border-red-500' : 'border-white/10'} rounded-lg focus:border-neon-cyan focus:outline-none transition-colors resize-none`}
+                  className={`w-full px-3 py-2.5 sm:px-4 sm:py-3 text-sm sm:text-base bg-white/5 border ${errors.message ? 'border-red-500' : 'border-white/10'} rounded-lg focus:border-neon-cyan focus:outline-none transition-colors resize-none`}
                 />
                 {errors.message && (
                   <motion.p
                     initial={{ opacity: 0, y: -5 }}
                     animate={{ opacity: 1, y: 0 }}
-                    className="text-red-400 text-sm mt-1"
+                    className="text-red-400 text-xs sm:text-sm mt-1"
                   >
                     {errors.message}
                   </motion.p>
@@ -236,7 +236,7 @@ export default function Contact() {
                 disabled={isSubmitting}
                 whileHover={{ scale: 1.02 }}
                 whileTap={{ scale: 0.98 }}
-                className="w-full px-6 py-3 bg-gradient-to-r from-neon-cyan to-neon-violet rounded-lg font-semibold text-black hover:shadow-2xl transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
+                className="w-full px-5 py-2.5 sm:px-6 sm:py-3 text-sm sm:text-base bg-gradient-to-r from-neon-cyan to-neon-violet rounded-lg font-semibold text-black hover:shadow-2xl transition-all duration-300 disabled:opacity-50 disabled:cursor-not-allowed"
               >
                 {isSubmitting ? 'Sending...' : 'Send Message'}
               </motion.button>
